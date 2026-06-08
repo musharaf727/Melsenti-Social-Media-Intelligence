@@ -1,0 +1,7 @@
+from melsenti.sentiment_model import predict_sentiment # pyright: ignore[reportMissingImports]
+
+print(
+    predict_sentiment(
+        "I love this phone"
+    )
+)
