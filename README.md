@@ -1,14 +1,27 @@
-# Melsenti
+# Melsenti - Social Media Intelligence Platform
 
-AI-Powered Social Media Intelligence Platform
+AI-powered platform for analyzing social media text using NLP.
 
-Features:
+## Features
 
-- Sentiment Analysis
-- Emotion Detection
+- Sentiment Analysis (DistilBERT)
+- Emotion Detection (RoBERTa)
 - Topic Detection
-- Trend Analytics
+- Keyword Extraction
 - FastAPI Backend
 - Streamlit Dashboard
-- Docker Deployment
-- CI/CD
+- CI/CD with GitHub Actions
+- Docker Support
+
+## Tech Stack
+
+- Python
+- FastAPI
+- Streamlit
+- Hugging Face Transformers
+- SQLAlchemy
+- Plotly
+
+## How to Run
+
+### Backend

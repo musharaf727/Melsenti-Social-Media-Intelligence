@@ -1,18 +1,33 @@
-body {
+.main {
 
-    background-color: #f8fafc;
+background-color:#F8FAFC;
 }
 
 h1 {
 
-    color: #0f172a;
+color:#0F172A;
 }
 
 .stButton button {
 
-    background-color: #2563eb;
+background:#2563EB;
 
-    color: white;
+color:white;
 
-    border-radius: 10px;
+border:none;
+
+border-radius:12px;
+
+padding:12px;
+}
+
+[data-testid="metric-container"] {
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0px 4px 12px rgba(0,0,0,0.05);
 }
