@@ -10,8 +10,6 @@ app = FastAPI(
     version="1.0.0"
 )
 
-app.include_router(router)
-
 
 @app.on_event("startup")
 def startup_event():
